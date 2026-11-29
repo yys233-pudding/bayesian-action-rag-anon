@@ -1,0 +1,367 @@
+[
+  {
+    "arm": "M1: Zero-Shot (App.A, No Reason)",
+    "n": 1147,
+    "n_sessions": 357,
+    "macro_acc": 4.73,
+    "micro_acc": 4.88,
+    "outcome_f1": 36.84,
+    "final_exact": 9.64,
+    "cat_acc": 26.68,
+    "illegal_rate": 8.63,
+    "jsd": 0.4543,
+    "buy_rate": 23.37,
+    "term_rate": 0.0,
+    "ret_maj_acc": null,
+    "avg_latency": 22.14,
+    "outcome_counts": {
+      "n_final": 363,
+      "tp": 35,
+      "fp": 114,
+      "fn": 6
+    },
+    "pred_dist": {
+      "product_click": 746,
+      "purchase": 268,
+      "invalid": 18,
+      "filter": 115
+    },
+    "gt_dist": {
+      "search": 423,
+      "terminate": 322,
+      "product_click": 319,
+      "purchase": 41,
+      "filter": 42
+    },
+    "per_cat_exact": {
+      "search": "0/423 (0.0%)",
+      "filter": "1/42 (2.4%)",
+      "product_click": "20/319 (6.3%)",
+      "purchase": "35/41 (85.4%)",
+      "terminate": "0/322 (0.0%)"
+    },
+    "p_micro_vs_M2": 0.405032,
+    "p_macro_vs_M2": 0.009799,
+    "p_micro_vs_M3": 0.007149,
+    "p_macro_vs_M3": 0.0001,
+    "p_micro_vs_M4a": 6.6e-05,
+    "p_macro_vs_M4a": 0.0001,
+    "p_micro_vs_M4b": 1e-06,
+    "p_macro_vs_M4b": 0.0001
+  },
+  {
+    "arm": "M2: 2-Stage Agent (alpha=0.0, No RAG)",
+    "n": 1147,
+    "n_sessions": 357,
+    "macro_acc": 6.28,
+    "micro_acc": 5.41,
+    "outcome_f1": 38.97,
+    "final_exact": 10.47,
+    "cat_acc": 29.73,
+    "illegal_rate": 12.03,
+    "jsd": 0.4598,
+    "buy_rate": 24.59,
+    "term_rate": 0.35,
+    "ret_maj_acc": null,
+    "avg_latency": 28.61,
+    "outcome_counts": {
+      "n_final": 363,
+      "tp": 38,
+      "fp": 116,
+      "fn": 3
+    },
+    "pred_dist": {
+      "product_click": 839,
+      "purchase": 282,
+      "terminate": 4,
+      "filter": 13,
+      "invalid": 9
+    },
+    "gt_dist": {
+      "search": 423,
+      "terminate": 322,
+      "product_click": 319,
+      "purchase": 41,
+      "filter": 42
+    },
+    "per_cat_exact": {
+      "search": "0/423 (0.0%)",
+      "filter": "1/42 (2.4%)",
+      "product_click": "23/319 (7.2%)",
+      "purchase": "37/41 (90.2%)",
+      "terminate": "1/322 (0.3%)"
+    },
+    "p_micro_vs_M1": 0.405032,
+    "p_macro_vs_M1": 0.009799,
+    "p_micro_vs_M3": 0.005223,
+    "p_macro_vs_M3": 0.0011,
+    "p_micro_vs_M4a": 3.3e-05,
+    "p_macro_vs_M4a": 0.0016,
+    "p_micro_vs_M4b": 0.0,
+    "p_macro_vs_M4b": 0.0001
+  },
+  {
+    "arm": "M3: Random-RAG Agent (alpha=0.5)",
+    "n": 1147,
+    "n_sessions": 357,
+    "macro_acc": 7.78,
+    "micro_acc": 6.8,
+    "outcome_f1": 38.25,
+    "final_exact": 15.7,
+    "cat_acc": 30.25,
+    "illegal_rate": 10.9,
+    "jsd": 0.3381,
+    "buy_rate": 22.58,
+    "term_rate": 6.54,
+    "ret_maj_acc": 32.69,
+    "avg_latency": 28.86,
+    "outcome_counts": {
+      "n_final": 363,
+      "tp": 35,
+      "fp": 107,
+      "fn": 6
+    },
+    "pred_dist": {
+      "product_click": 782,
+      "purchase": 259,
+      "search": 9,
+      "terminate": 75,
+      "filter": 13,
+      "invalid": 9
+    },
+    "gt_dist": {
+      "search": 423,
+      "terminate": 322,
+      "product_click": 319,
+      "purchase": 41,
+      "filter": 42
+    },
+    "per_cat_exact": {
+      "search": "0/423 (0.0%)",
+      "filter": "1/42 (2.4%)",
+      "product_click": "20/319 (6.3%)",
+      "purchase": "34/41 (82.9%)",
+      "terminate": "23/322 (7.1%)"
+    },
+    "p_micro_vs_M1": 0.007149,
+    "p_macro_vs_M1": 0.0001,
+    "p_micro_vs_M2": 0.005223,
+    "p_macro_vs_M2": 0.0011,
+    "p_micro_vs_M4a": 0.069346,
+    "p_macro_vs_M4a": 0.263274,
+    "p_micro_vs_M4b": 0.002049,
+    "p_macro_vs_M4b": 0.007999
+  },
+  {
+    "arm": "M4a: Semantic-RAG Agent (alpha=0.5)",
+    "n": 1147,
+    "n_sessions": 357,
+    "macro_acc": 8.77,
+    "micro_acc": 8.37,
+    "outcome_f1": 38.66,
+    "final_exact": 19.56,
+    "cat_acc": 33.48,
+    "illegal_rate": 11.77,
+    "jsd": 0.2556,
+    "buy_rate": 12.73,
+    "term_rate": 9.76,
+    "ret_maj_acc": 38.54,
+    "avg_latency": 26.78,
+    "outcome_counts": {
+      "n_final": 363,
+      "tp": 23,
+      "fp": 55,
+      "fn": 18
+    },
+    "pred_dist": {
+      "product_click": 832,
+      "terminate": 112,
+      "purchase": 146,
+      "search": 35,
+      "filter": 13,
+      "invalid": 9
+    },
+    "gt_dist": {
+      "search": 423,
+      "terminate": 322,
+      "product_click": 319,
+      "purchase": 41,
+      "filter": 42
+    },
+    "per_cat_exact": {
+      "search": "0/423 (0.0%)",
+      "filter": "1/42 (2.4%)",
+      "product_click": "24/319 (7.5%)",
+      "purchase": "22/41 (53.7%)",
+      "terminate": "49/322 (15.2%)"
+    },
+    "p_micro_vs_M1": 6.6e-05,
+    "p_macro_vs_M1": 0.0001,
+    "p_micro_vs_M2": 3.3e-05,
+    "p_macro_vs_M2": 0.0016,
+    "p_micro_vs_M3": 0.069346,
+    "p_macro_vs_M3": 0.263274,
+    "p_micro_vs_M4b": 0.009041,
+    "p_macro_vs_M4b": 0.005599
+  },
+  {
+    "arm": "M4b: Semantic-RAG Agent (alpha=0.7)",
+    "n": 1147,
+    "n_sessions": 357,
+    "macro_acc": 10.69,
+    "micro_acc": 9.76,
+    "outcome_f1": 34.88,
+    "final_exact": 23.97,
+    "cat_acc": 34.96,
+    "illegal_rate": 10.81,
+    "jsd": 0.2079,
+    "buy_rate": 7.5,
+    "term_rate": 14.91,
+    "ret_maj_acc": 38.54,
+    "avg_latency": 26.31,
+    "outcome_counts": {
+      "n_final": 363,
+      "tp": 15,
+      "fp": 30,
+      "fn": 26
+    },
+    "pred_dist": {
+      "product_click": 822,
+      "terminate": 171,
+      "search": 46,
+      "purchase": 86,
+      "filter": 13,
+      "invalid": 9
+    },
+    "gt_dist": {
+      "search": 423,
+      "terminate": 322,
+      "product_click": 319,
+      "purchase": 41,
+      "filter": 42
+    },
+    "per_cat_exact": {
+      "search": "0/423 (0.0%)",
+      "filter": "1/42 (2.4%)",
+      "product_click": "24/319 (7.5%)",
+      "purchase": "14/41 (34.1%)",
+      "terminate": "73/322 (22.7%)"
+    },
+    "p_micro_vs_M1": 1e-06,
+    "p_macro_vs_M1": 0.0001,
+    "p_micro_vs_M2": 0.0,
+    "p_macro_vs_M2": 0.0001,
+    "p_micro_vs_M3": 0.002049,
+    "p_macro_vs_M3": 0.007999,
+    "p_micro_vs_M4a": 0.009041,
+    "p_macro_vs_M4a": 0.005599
+  },
+  {
+    "arm": "M5: Action-Code Agent (alpha=0.5)",
+    "n": 1147,
+    "n_sessions": 357,
+    "macro_acc": 13.41,
+    "micro_acc": 11.33,
+    "outcome_f1": 39.77,
+    "final_exact": 29.75,
+    "cat_acc": 34.44,
+    "illegal_rate": 9.68,
+    "jsd": 0.2821,
+    "buy_rate": 20.66,
+    "term_rate": 14.04,
+    "ret_maj_acc": 42.02,
+    "avg_latency": 23.99,
+    "outcome_counts": {
+      "n_final": 363,
+      "tp": 35,
+      "fp": 100,
+      "fn": 6
+    },
+    "pred_dist": {
+      "product_click": 722,
+      "terminate": 161,
+      "purchase": 237,
+      "filter": 10,
+      "search": 10,
+      "invalid": 7
+    },
+    "gt_dist": {
+      "search": 423,
+      "terminate": 322,
+      "product_click": 319,
+      "purchase": 41,
+      "filter": 42
+    },
+    "per_cat_exact": {
+      "search": "0/423 (0.0%)",
+      "filter": "1/42 (2.4%)",
+      "product_click": "21/319 (6.6%)",
+      "purchase": "34/41 (82.9%)",
+      "terminate": "74/322 (23.0%)"
+    },
+    "p_micro_vs_M1": 0.0,
+    "p_macro_vs_M1": 0.0001,
+    "p_micro_vs_M2": 0.0,
+    "p_macro_vs_M2": 0.0001,
+    "p_micro_vs_M3": 0.0,
+    "p_macro_vs_M3": 0.0001,
+    "p_micro_vs_M4a": 0.001382,
+    "p_macro_vs_M4a": 0.0002,
+    "p_micro_vs_M4b": 0.150528,
+    "p_macro_vs_M4b": 0.037496
+  },
+  {
+    "arm": "M6: Action-Code Agent (alpha=0.7)",
+    "n": 1147,
+    "n_sessions": 357,
+    "macro_acc": 14.63,
+    "micro_acc": 11.68,
+    "outcome_f1": 35.9,
+    "final_exact": 31.13,
+    "cat_acc": 35.05,
+    "illegal_rate": 8.98,
+    "jsd": 0.227,
+    "buy_rate": 16.56,
+    "term_rate": 18.31,
+    "ret_maj_acc": 42.02,
+    "avg_latency": 23.22,
+    "outcome_counts": {
+      "n_final": 363,
+      "tp": 28,
+      "fp": 87,
+      "fn": 13
+    },
+    "pred_dist": {
+      "product_click": 702,
+      "terminate": 210,
+      "purchase": 190,
+      "filter": 13,
+      "search": 25,
+      "invalid": 7
+    },
+    "gt_dist": {
+      "search": 423,
+      "terminate": 322,
+      "product_click": 319,
+      "purchase": 41,
+      "filter": 42
+    },
+    "per_cat_exact": {
+      "search": "0/423 (0.0%)",
+      "filter": "1/42 (2.4%)",
+      "product_click": "20/319 (6.3%)",
+      "purchase": "27/41 (65.9%)",
+      "terminate": "86/322 (26.7%)"
+    },
+    "p_micro_vs_M1": 0.0,
+    "p_macro_vs_M1": 0.0001,
+    "p_micro_vs_M2": 0.0,
+    "p_macro_vs_M2": 0.0001,
+    "p_micro_vs_M3": 0.0,
+    "p_macro_vs_M3": 0.0001,
+    "p_micro_vs_M4a": 0.000667,
+    "p_macro_vs_M4a": 0.0001,
+    "p_micro_vs_M4b": 0.081862,
+    "p_macro_vs_M4b": 0.0038
+  }
+]

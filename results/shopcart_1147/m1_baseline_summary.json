@@ -1,0 +1,42 @@
+{
+  "arm": "M1: Zero-Shot (App.A, No Reason)",
+  "n": 1147,
+  "n_sessions": 357,
+  "macro_acc": 4.73,
+  "micro_acc": 4.88,
+  "outcome_f1": 36.84,
+  "final_exact": 9.64,
+  "cat_acc": 26.68,
+  "illegal_rate": 8.63,
+  "jsd": 0.4543,
+  "buy_rate": 23.37,
+  "term_rate": 0.0,
+  "ret_maj_acc": null,
+  "avg_latency": 22.14,
+  "outcome_counts": {
+    "n_final": 363,
+    "tp": 35,
+    "fp": 114,
+    "fn": 6
+  },
+  "pred_dist": {
+    "product_click": 746,
+    "purchase": 268,
+    "invalid": 18,
+    "filter": 115
+  },
+  "gt_dist": {
+    "search": 423,
+    "terminate": 322,
+    "product_click": 319,
+    "purchase": 41,
+    "filter": 42
+  },
+  "per_cat_exact": {
+    "search": "0/423 (0.0%)",
+    "filter": "1/42 (2.4%)",
+    "product_click": "20/319 (6.3%)",
+    "purchase": "35/41 (85.4%)",
+    "terminate": "0/322 (0.0%)"
+  }
+}

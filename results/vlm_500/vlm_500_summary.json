@@ -1,0 +1,72 @@
+[
+  {
+    "condition": "C1: Text-Only (No Reasoning)",
+    "n": 500,
+    "exact_acc": 4.0,
+    "type_acc": 13.2,
+    "illegal_rate": 2.2,
+    "purchase_rate": 0.0,
+    "avg_latency": 6.72,
+    "pred_types": {
+      "terminate": 438,
+      "click": 59,
+      "input": 2,
+      "invalid": 1
+    },
+    "p_exact_vs_C1": 1.0,
+    "p_exact_vs_C2": 2.6e-05
+  },
+  {
+    "condition": "C2: Text-Only (+ Reasoning)",
+    "n": 500,
+    "exact_acc": 11.2,
+    "type_acc": 78.4,
+    "illegal_rate": 54.2,
+    "purchase_rate": 2.2,
+    "avg_latency": 9.95,
+    "pred_types": {
+      "terminate": 41,
+      "click": 402,
+      "input": 28,
+      "invalid": 18,
+      "scroll": 11
+    },
+    "p_exact_vs_C1": 2.6e-05,
+    "p_exact_vs_C2": 1.0
+  },
+  {
+    "condition": "C3: Text + Image (No Reasoning)",
+    "n": 500,
+    "exact_acc": 8.6,
+    "type_acc": 35.6,
+    "illegal_rate": 24.2,
+    "purchase_rate": 0.0,
+    "avg_latency": 17.3,
+    "pred_types": {
+      "terminate": 325,
+      "click": 169,
+      "invalid": 4,
+      "input": 2
+    },
+    "p_exact_vs_C1": 0.000431,
+    "p_exact_vs_C2": 0.136032
+  },
+  {
+    "condition": "C4: Text + Image (+ Reasoning)",
+    "n": 500,
+    "exact_acc": 9.0,
+    "type_acc": 69.6,
+    "illegal_rate": 81.8,
+    "purchase_rate": 3.2,
+    "avg_latency": 20.13,
+    "pred_types": {
+      "terminate": 20,
+      "click": 362,
+      "invalid": 46,
+      "scroll": 47,
+      "input": 25
+    },
+    "p_exact_vs_C1": 0.002228,
+    "p_exact_vs_C2": 0.214539
+  }
+]
